@@ -1,4 +1,4 @@
-# Hi, I'm Nikhil 👋
+# Hi, I'm Nikhil, 15yrs old👋
 
 Engineer focused on **applied machine learning, multi-agent AI systems, and hardware**.
 
