@@ -12,7 +12,7 @@ Engineer focused on **applied machine learning, multi-agent AI systems, and hard
 - **ML Engineer @ Genivra**: built predictive models to forecast clinical trial success
 
 ### 🏆 Highlights
-- 🥈 **2nd Place Overall, YC × Moss Conversational AI Hackathon** (June 2026): youngest competitor to place; co-built *Jarvis*, a wearable vision-and-audio AI copilot for hardware engineers
+- 🥇 **Youngest YC Hackathon Winner Ever**: 2nd Place Overall at the YC × Moss Conversational AI Hackathon (June 2026); co-built *Jarvis*, a wearable vision-and-audio AI copilot for hardware engineers
 - 🚀 **1st Place & Global Nominee, NASA Space Apps Challenge** (Ames Research Center, Mountain View region)
 - 🏅 **6× hackathon winner**
 
@@ -36,4 +36,5 @@ Engineer focused on **applied machine learning, multi-agent AI systems, and hard
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🌐 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-konduru-7b6828372/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikhilkonduru8@gmail.com)
