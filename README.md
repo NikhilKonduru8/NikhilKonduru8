@@ -4,7 +4,7 @@ Engineer focused on **applied machine learning, multi-agent AI systems, and hard
 
 ### 🔨 Current
 - 📈 **Founder, [Nook](https://trynook.org)**: scaled to 1.5k+ installs and 500+ weekly active users in 2 months with zero paid marketing; $2.5k ARR within 5 days of launching paid plans
-- 🟢 ** Official Open-source contributor, [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab)**: merged fixes to NVIDIA's robot-learning framework ([listed contributor](https://github.com/isaac-sim/IsaacLab/blob/main/CONTRIBUTORS.md))
+- 🟢 **Official Open-source contributor, [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab)**: merged fixes to NVIDIA's robot-learning framework ([listed contributor](https://github.com/isaac-sim/IsaacLab/blob/main/CONTRIBUTORS.md))
 - 🤖 **Autonomous Lead, FTC Team 25810 Cerberus**: autonomous navigation, vision pipelines, and driver-control systems
 
 ### 💼 Previously
